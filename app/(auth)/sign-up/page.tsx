@@ -17,7 +17,7 @@ export default async function SignUpPage() {
   if (await getSession()) redirect("/dashboard");
 
   return (
-    <Card>
+    <Card className="border-0 bg-transparent p-0 shadow-none md:p-0">
       <CardHeader>
         <CardTitle>Create your account</CardTitle>
         <CardDescription>One account for everything hostel.</CardDescription>
