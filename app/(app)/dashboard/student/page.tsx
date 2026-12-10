@@ -2,17 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 
-import {
-  ArrowRight,
-  BedDouble,
-  Building2,
-  DoorOpen,
-  KeyRound,
-  Megaphone,
-  MessageSquareWarning,
-  Pin,
-  UserRound,
-} from "lucide-react";
+import { ArrowRight, BedDouble, Building, DoorOpen, KeyRound, Megaphone, MessageSquareAlert, Pin, CircleUser } from "@keyline-icons/react/duotone";
 
 import { NewComplaintDialog } from "@/components/complaints/new-complaint-dialog";
 import { EmptyState } from "@/components/layout/empty-state";
@@ -141,7 +131,7 @@ export default async function StudentDashboardPage() {
                     <div>
                       <p className="text-ink-tertiary">Block</p>
                       <p className="text-ink mt-0.5 flex items-center gap-1.5">
-                        <Building2
+                        <Building
                           className="text-ink-tertiary size-3.5"
                           aria-hidden
                         />
@@ -208,7 +198,7 @@ export default async function StudentDashboardPage() {
               <div className="mt-4 lg:mt-3">
                 {complaints.recent.length === 0 ? (
                   <EmptyState
-                    icon={MessageSquareWarning}
+                    icon={MessageSquareAlert}
                     title="No complaints yet"
                     description="Raise a complaint when something in your room or block needs attention."
                     action={<NewComplaintDialog activeRoom={activeRoom} />}
@@ -254,7 +244,7 @@ export default async function StudentDashboardPage() {
             <Card className="lg:p-5">
               <CardHeader>
                 <CardTitle className="flex items-center gap-2">
-                  <UserRound className="text-accent size-4" aria-hidden />
+                  <CircleUser className="text-accent size-4" aria-hidden />
                   Complete your profile
                 </CardTitle>
               </CardHeader>
@@ -330,7 +320,7 @@ export default async function StudentDashboardPage() {
                 </Button>
                 <Button variant="secondary" asChild>
                   <Link href="/profile">
-                    <UserRound aria-hidden />
+                    <CircleUser aria-hidden />
                     View profile
                   </Link>
                 </Button>

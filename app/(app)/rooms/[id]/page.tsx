@@ -2,14 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 
-import {
-  ArrowLeft,
-  BedDouble,
-  Building2,
-  IndianRupee,
-  Layers,
-  Users,
-} from "lucide-react";
+import { ArrowLeft, BedDouble, Building, IndianRupee, Layers, Users } from "@keyline-icons/react/duotone";
 
 import { AllocationRowActions } from "@/components/allocations/allocation-actions";
 import type { AllocatableRoom } from "@/components/allocations/move-room-dialog";
@@ -158,7 +151,7 @@ export default async function RoomDetailsPage({
               <div>
                 <p className="text-ink-tertiary">Block</p>
                 <p className="text-ink mt-0.5 flex items-center gap-1.5">
-                  <Building2
+                  <Building
                     className="text-ink-tertiary size-3.5"
                     aria-hidden
                   />

@@ -4,8 +4,8 @@ import { useMemo, useState } from "react";
 
 import { useRouter } from "next/navigation";
 
-import { Check, Loader2, Plus, Search } from "lucide-react";
-import { toast } from "sonner";
+import { Check, Loader, Plus, Search } from "@keyline-icons/react/duotone";
+import { toast } from "notch-toast";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -263,7 +263,7 @@ export function AllocateDialog({
           </Button>
           <Button onClick={submit} disabled={pending || !studentId || !roomId}>
             {pending ? (
-              <Loader2
+              <Loader
                 className="animate-spin motion-reduce:animate-none"
                 aria-hidden
               />

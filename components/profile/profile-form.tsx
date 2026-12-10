@@ -4,8 +4,8 @@ import { Controller } from "react-hook-form";
 
 import { useRouter } from "next/navigation";
 
-import { Loader2, Save } from "lucide-react";
-import { toast } from "sonner";
+import { Loader, Save } from "@keyline-icons/react/duotone";
+import { toast } from "notch-toast";
 
 import { updateProfileAction } from "@/app/(app)/profile/actions";
 import { Button } from "@/components/ui/button";
@@ -220,7 +220,7 @@ export function ProfileForm({ user }: { user: ProfileUser }) {
       <div className="border-line mt-1 flex justify-end border-t pt-4">
         <Button type="submit" disabled={isSubmitting}>
           {isSubmitting ? (
-            <Loader2
+            <Loader
               className="animate-spin motion-reduce:animate-none"
               aria-hidden
             />

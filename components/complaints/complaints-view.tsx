@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 
-import { MessageSquareWarning, RotateCcw, Search } from "lucide-react";
+import { MessageSquareAlert, RotateCcw, Search } from "@keyline-icons/react/duotone";
 
 import { NewComplaintDialog } from "@/components/complaints/new-complaint-dialog";
 import { QuickStatus } from "@/components/complaints/quick-status";
@@ -216,7 +216,7 @@ export function ComplaintsView({
 
       {complaints.length === 0 ? (
         <EmptyState
-          icon={MessageSquareWarning}
+          icon={MessageSquareAlert}
           title={
             isAdmin ? "No complaints match these filters" : "No complaints yet"
           }

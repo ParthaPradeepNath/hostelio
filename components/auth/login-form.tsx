@@ -3,8 +3,8 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 
-import { Loader2, LogIn } from "lucide-react";
-import { toast } from "sonner";
+import { Loader, LogIn } from "@keyline-icons/react/duotone";
+import { toast } from "notch-toast";
 import type { z } from "zod";
 
 import { PasswordInput } from "@/components/auth/password-input";
@@ -104,7 +104,7 @@ export function LoginForm({ next }: { next?: string }) {
           className="mt-1 w-full"
         >
           {isSubmitting ? (
-            <Loader2
+            <Loader
               className="animate-spin motion-reduce:animate-none"
               aria-hidden
             />

@@ -2,14 +2,7 @@
 
 import Link from "next/link";
 
-import {
-  CircleUserRound,
-  DoorOpen,
-  KeyRound,
-  LayoutDashboard,
-  Megaphone,
-  MessageSquareWarning,
-} from "lucide-react";
+import { CircleUser, DoorOpen, KeyRound, LayoutDashboard, Megaphone, MessageSquareAlert } from "@keyline-icons/react/duotone";
 
 import {
   SidebarNav,
@@ -29,9 +22,9 @@ const ICONS = {
   dashboard: LayoutDashboard,
   rooms: DoorOpen,
   allocations: KeyRound,
-  complaints: MessageSquareWarning,
+  complaints: MessageSquareAlert,
   notices: Megaphone,
-  profile: CircleUserRound,
+  profile: CircleUser,
 } as const;
 
 type NavItem = {

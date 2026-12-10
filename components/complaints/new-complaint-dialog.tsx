@@ -5,8 +5,8 @@ import { Controller } from "react-hook-form";
 
 import { useRouter } from "next/navigation";
 
-import { Loader2, Plus } from "lucide-react";
-import { toast } from "sonner";
+import { Loader, Plus } from "@keyline-icons/react/duotone";
+import { toast } from "notch-toast";
 
 import type { ActiveRoomOption } from "@/components/complaints/types";
 import { Button } from "@/components/ui/button";
@@ -76,9 +76,7 @@ export function NewComplaintDialog({
           ...(activeRoom ? { roomId: activeRoom.id } : {}),
         }),
       });
-      toast.success("Complaint raised", {
-        description: "We are analyzing it and will route it to the right team.",
-      });
+      toast.success("Complaint submitted. We'll route it to the right team.");
       setOpen(false);
       reset();
       router.refresh();
@@ -233,7 +231,7 @@ export function NewComplaintDialog({
             </Button>
             <Button type="submit" disabled={isSubmitting}>
               {isSubmitting ? (
-                <Loader2
+                <Loader
                   className="animate-spin motion-reduce:animate-none"
                   aria-hidden
                 />

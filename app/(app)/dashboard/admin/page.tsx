@@ -4,16 +4,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 
-import {
-  BedDouble,
-  Building2,
-  CheckCircle2,
-  DoorOpen,
-  MessageSquareWarning,
-  Plus,
-  UserPlus,
-  Wrench,
-} from "lucide-react";
+import { BedDouble, Building, CircleCheck, DoorOpen, MessageSquareAlert, Plus, UserPlus, Wrench } from "@keyline-icons/react/duotone";
 
 import {
   AiSummaryCard,
@@ -92,7 +83,7 @@ export default async function AdminDashboardPage() {
               ? `${Math.round((stats.occupiedBeds / stats.totalBeds) * 100)}% occupancy`
               : "No beds configured"
           }
-          icon={Building2}
+          icon={Building}
         />
         <StatCard
           label="Available beds"
@@ -104,7 +95,7 @@ export default async function AdminDashboardPage() {
         <StatCard
           label="Open complaints"
           value={formatCount(stats.openComplaints)}
-          icon={MessageSquareWarning}
+          icon={MessageSquareAlert}
         />
         <StatCard
           label="In progress"
@@ -114,7 +105,7 @@ export default async function AdminDashboardPage() {
         <StatCard
           label="Resolved this month"
           value={formatCount(stats.resolvedThisMonth)}
-          icon={CheckCircle2}
+          icon={CircleCheck}
           className="sm:col-span-2 xl:col-span-1"
         />
       </div>

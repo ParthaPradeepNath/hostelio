@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-import { Monitor, Moon, Sun } from "lucide-react";
+import { Monitor, Moon, Sun } from "@keyline-icons/react/duotone";
 
 import { Button } from "@/components/ui/button";
 import {

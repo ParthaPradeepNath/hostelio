@@ -5,7 +5,8 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-import type { LucideIcon } from "lucide-react";
+import type { IconProps } from "@keyline-icons/react/duotone";
+import type { ComponentType } from "react";
 
 import {
   SidebarGroup,
@@ -21,7 +22,7 @@ export type SidebarNavItem = {
   key: string;
   href: string;
   label: string;
-  icon: LucideIcon;
+  icon: ComponentType<IconProps>;
 };
 
 type PillBox = { x: number; y: number; w: number; h: number };

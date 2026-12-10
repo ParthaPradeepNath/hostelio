@@ -2,7 +2,7 @@ import { cookies } from "next/headers";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@keyline-icons/react/duotone";
 
 import { Brand } from "@/components/layout/brand";
 import Grass from "@/components/layout/grass";

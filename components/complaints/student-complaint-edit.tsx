@@ -5,8 +5,8 @@ import { Controller } from "react-hook-form";
 
 import { useRouter } from "next/navigation";
 
-import { Loader2, Pencil } from "lucide-react";
-import { toast } from "sonner";
+import { Loader, Pen } from "@keyline-icons/react/duotone";
+import { toast } from "notch-toast";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -100,7 +100,7 @@ export function StudentComplaintEdit({
       }}
     >
       <Button variant="secondary" size="sm" onClick={() => setOpen(true)}>
-        <Pencil aria-hidden />
+        <Pen aria-hidden />
         Edit complaint
       </Button>
       <DialogContent aria-describedby="edit-complaint-description">
@@ -185,7 +185,7 @@ export function StudentComplaintEdit({
             </Button>
             <Button type="submit" disabled={isSubmitting}>
               {isSubmitting ? (
-                <Loader2
+                <Loader
                   className="animate-spin motion-reduce:animate-none"
                   aria-hidden
                 />

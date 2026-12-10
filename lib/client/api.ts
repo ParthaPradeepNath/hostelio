@@ -32,7 +32,7 @@ export async function apiRequest<T>(
   });
 
   if (!response.ok) {
-    let message = "Something went wrong. Try again.";
+    let message = "Couldn't complete the request. Try again.";
     let code: string | undefined;
     let details: Record<string, string> | undefined;
     try {
@@ -65,7 +65,7 @@ export async function apiRequest<T>(
 export function errorMessage(error: unknown) {
   if (error instanceof ApiClientError) return error.message;
   if (error instanceof Error && error.message) return error.message;
-  return "Something went wrong. Try again.";
+  return "Couldn't complete the request. Try again.";
 }
 
 export function fieldError(error: unknown, field: string) {

@@ -4,8 +4,8 @@ import { useState } from "react";
 
 import { useRouter } from "next/navigation";
 
-import { Loader2, MoveRight } from "lucide-react";
-import { toast } from "sonner";
+import { Loader, MoveRight } from "@keyline-icons/react/duotone";
+import { toast } from "notch-toast";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -131,7 +131,7 @@ export function MoveRoomDialog({
           </Button>
           <Button onClick={submit} disabled={pending || options.length === 0}>
             {pending ? (
-              <Loader2
+              <Loader
                 className="animate-spin motion-reduce:animate-none"
                 aria-hidden
               />

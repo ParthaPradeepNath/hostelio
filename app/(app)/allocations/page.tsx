@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 
-import { KeyRound } from "lucide-react";
+import { KeyRound } from "@keyline-icons/react/duotone";
 
 import { AllocateDialog } from "@/components/allocations/allocate-dialog";
 import { AllocationRowActions } from "@/components/allocations/allocation-actions";

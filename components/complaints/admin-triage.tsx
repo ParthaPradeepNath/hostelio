@@ -4,8 +4,8 @@ import { useState } from "react";
 
 import { useRouter } from "next/navigation";
 
-import { Loader2, Save } from "lucide-react";
-import { toast } from "sonner";
+import { Loader, Save } from "@keyline-icons/react/duotone";
+import { toast } from "notch-toast";
 
 import { Button } from "@/components/ui/button";
 import { Field } from "@/components/ui/field";
@@ -188,7 +188,7 @@ export function AdminTriage({
         </p>
         <Button type="button" onClick={save} disabled={pending || !changed}>
           {pending ? (
-            <Loader2
+            <Loader
               className="animate-spin motion-reduce:animate-none"
               aria-hidden
             />

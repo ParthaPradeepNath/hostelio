@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 
-import { Megaphone, Pin } from "lucide-react";
+import { Megaphone, Pin } from "@keyline-icons/react/duotone";
 
 import { EmptyState } from "@/components/layout/empty-state";
 import { PageHeader } from "@/components/layout/page-header";

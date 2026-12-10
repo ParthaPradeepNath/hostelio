@@ -5,8 +5,8 @@ import { Controller } from "react-hook-form";
 
 import { useRouter } from "next/navigation";
 
-import { Loader2 } from "lucide-react";
-import { toast } from "sonner";
+import { Loader } from "@keyline-icons/react/duotone";
+import { toast } from "notch-toast";
 
 import type {
   RoomListItem,
@@ -356,7 +356,7 @@ export function RoomFormDialog({
             </Button>
             <Button type="submit" disabled={isSubmitting}>
               {isSubmitting ? (
-                <Loader2
+                <Loader
                   className="animate-spin motion-reduce:animate-none"
                   aria-hidden
                 />

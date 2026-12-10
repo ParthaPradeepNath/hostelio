@@ -5,14 +5,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 
-import {
-  DoorOpen,
-  LayoutGrid,
-  List,
-  Plus,
-  RotateCcw,
-  Search,
-} from "lucide-react";
+import { DoorOpen, Grid2x2, List, Plus, RotateCcw, Search } from "@keyline-icons/react/duotone";
 
 import { EmptyState } from "@/components/layout/empty-state";
 import { PageHeader } from "@/components/layout/page-header";
@@ -251,7 +244,7 @@ export function RoomsView({
             aria-pressed={view === "grid"}
             onClick={() => setView("grid")}
           >
-            <LayoutGrid aria-hidden />
+            <Grid2x2 aria-hidden />
           </Button>
         </div>
       </div>

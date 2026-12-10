@@ -2,7 +2,7 @@
 
 import * as React from "react";
 
-import { Eye, EyeOff } from "lucide-react";
+import { Eye, EyeOff } from "@keyline-icons/react/duotone";
 
 import { Input } from "@/components/ui/input";
 import { cn } from "@/lib/utils";

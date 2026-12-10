@@ -4,8 +4,8 @@ import { useState } from "react";
 
 import { useRouter } from "next/navigation";
 
-import { Loader2, Megaphone } from "lucide-react";
-import { toast } from "sonner";
+import { Loader, Megaphone } from "@keyline-icons/react/duotone";
+import { toast } from "notch-toast";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -158,7 +158,7 @@ export function PublishNoticeDialog() {
             </Button>
             <Button type="submit" disabled={isSubmitting}>
               {isSubmitting ? (
-                <Loader2
+                <Loader
                   className="animate-spin motion-reduce:animate-none"
                   aria-hidden
                 />

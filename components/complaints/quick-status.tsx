@@ -4,8 +4,8 @@ import { useEffect, useState } from "react";
 
 import { useRouter } from "next/navigation";
 
-import { ChevronDown, Loader2 } from "lucide-react";
-import { toast } from "sonner";
+import { ChevronDown, Loader } from "@keyline-icons/react/duotone";
+import { toast } from "notch-toast";
 
 import { StatusBadge } from "@/components/status-badge";
 import { Button } from "@/components/ui/button";
@@ -90,7 +90,7 @@ export function QuickStatus({
             disabled={pending}
           >
             {pending ? (
-              <Loader2
+              <Loader
                 className="animate-spin motion-reduce:animate-none"
                 aria-hidden
               />

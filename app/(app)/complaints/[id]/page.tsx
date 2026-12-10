@@ -2,14 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 
-import {
-  ArrowLeft,
-  Bot,
-  CheckCircle2,
-  Clock,
-  Sparkles,
-  UserRound,
-} from "lucide-react";
+import { ArrowLeft, Bot, CircleCheck, Clock, Sparkles, CircleUser } from "@keyline-icons/react/duotone";
 
 import { AdminTriage } from "@/components/complaints/admin-triage";
 import { StudentComplaintEdit } from "@/components/complaints/student-complaint-edit";
@@ -75,7 +68,7 @@ export default async function ComplaintDetailsPage({
             key: "resolved",
             label: "Resolved",
             date: complaint.resolvedAt,
-            icon: CheckCircle2,
+            icon: CircleCheck,
           },
         ]
       : []),
@@ -282,7 +275,7 @@ export default async function ComplaintDetailsPage({
                   <div className="flex items-center justify-between gap-3">
                     <dt className="text-ink-tertiary">Student</dt>
                     <dd className="text-ink flex items-center gap-1.5">
-                      <UserRound
+                      <CircleUser
                         className="text-ink-tertiary size-3.5"
                         aria-hidden
                       />

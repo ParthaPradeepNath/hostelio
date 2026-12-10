@@ -4,8 +4,8 @@ import { useState } from "react";
 
 import { useRouter } from "next/navigation";
 
-import { DoorOpen, MoreHorizontal, MoveRight, Trash2 } from "lucide-react";
-import { toast } from "sonner";
+import { DoorOpen, MoreHorizontal, MoveRight, Delete } from "@keyline-icons/react/duotone";
+import { toast } from "notch-toast";
 
 import { ConfirmDialog } from "@/components/allocations/confirm-dialog";
 import {
@@ -154,7 +154,7 @@ export function AllocationRowActions({
             onSelect={() => setDeleteOpen(true)}
             className="text-danger data-[highlighted]:bg-danger-soft"
           >
-            <Trash2 aria-hidden />
+            <Delete aria-hidden />
             Delete record
           </DropdownMenuItem>
         </DropdownMenuContent>

@@ -5,8 +5,8 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 
-import { LogOut, UserRound } from "lucide-react";
-import { toast } from "sonner";
+import { LogOut, CircleUser } from "@keyline-icons/react/duotone";
+import { toast } from "notch-toast";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -68,7 +68,7 @@ export function AccountMenu({ name, email }: AccountMenuProps) {
         <DropdownMenuSeparator />
         <DropdownMenuItem asChild>
           <Link href="/profile">
-            <UserRound aria-hidden />
+            <CircleUser aria-hidden />
             Profile
           </Link>
         </DropdownMenuItem>

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-import { Loader2 } from "lucide-react";
+import { Loader } from "@keyline-icons/react/duotone";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -68,7 +68,7 @@ export function ConfirmDialog({
             disabled={pending}
           >
             {pending ? (
-              <Loader2
+              <Loader
                 className="animate-spin motion-reduce:animate-none"
                 aria-hidden
               />

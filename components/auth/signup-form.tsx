@@ -5,8 +5,8 @@ import { Controller } from "react-hook-form";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 
-import { Loader2, UserPlus } from "lucide-react";
-import { toast } from "sonner";
+import { Loader, UserPlus } from "@keyline-icons/react/duotone";
+import { toast } from "notch-toast";
 import type { z } from "zod";
 
 import { PasswordInput } from "@/components/auth/password-input";
@@ -219,7 +219,7 @@ export function SignupForm({
           className="mt-1 w-full"
         >
           {isSubmitting ? (
-            <Loader2
+            <Loader
               className="animate-spin motion-reduce:animate-none"
               aria-hidden
             />
